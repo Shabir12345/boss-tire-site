@@ -80,6 +80,7 @@ export function LocalBusinessJsonLd() {
     sameAs: [
       BUSINESS.socials.facebook,
       BUSINESS.socials.instagram,
+      BUSINESS.ratedLocal.url,
     ],
   };
   return (
