@@ -57,6 +57,12 @@ export const BUSINESS = {
     facebook: "https://www.facebook.com/profile.php?id=61556088204894",
     instagram: "https://www.instagram.com/bosstire0",
   },
+  // Claimed RatedLocal directory profile (2026-12-02). Linked from the homepage
+  // reviews band and the Contact page badge, and listed in sameAs.
+  ratedLocal: {
+    slug: "boss-tires-scarborough",
+    url: "https://ratedlocal.ca/biz/boss-tires-scarborough",
+  },
   // Verified Google listing — reviews, hours, service area entity.
   // query_place_id pins the link to the verified listing itself, not a search.
   googlePlaceId: "ChIJf3QGdO_P1IkRrhtJ4YJP-B4",

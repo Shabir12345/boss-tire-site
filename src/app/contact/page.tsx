@@ -4,6 +4,7 @@ import { TrustStrip } from "@/components/sections/TrustStrip";
 import { ContactForm } from "@/components/contact/ContactForm";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { CallButton } from "@/components/ui/Button";
+import { RatedLocalBadge } from "@/components/ui/RatedLocalBadge";
 import { buildMetadata } from "@/lib/seo";
 import { BreadcrumbJsonLd } from "@/lib/jsonld";
 import { BUSINESS, addressDisplay, telHref, telHrefSecondary, mailHref, mapsEmbedSrc, mapsLinkHref } from "@/lib/business";
@@ -62,6 +63,11 @@ export default function ContactPage() {
                 <p className="font-display text-sm font-bold uppercase tracking-widest text-[var(--color-muted)]">Hours</p>
                 <p className="mt-1 text-[var(--color-body)]">{BUSINESS.hours.weekdays}</p>
                 <p className="text-[var(--color-muted)]">{BUSINESS.hours.weekend}</p>
+              </div>
+
+              <div>
+                <p className="font-display text-sm font-bold uppercase tracking-widest text-[var(--color-muted)]">Reviews</p>
+                <RatedLocalBadge className="mt-2" />
               </div>
             </div>
 
